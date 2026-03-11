@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>AI Model Arena</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+
+<h2>🤖 AI Model Arena</h2>
+
+<button onclick="toggleSettings()">⚙ Settings</button>
+
+</header>
+
+<div id="settings" class="settings hidden">
+
+<h3>Add OpenRouter API Key</h3>
+
+<input id="apikey" placeholder="Paste your API key">
+
+<button onclick="saveKey()">Save Key</button>
+
+</div>
+
+
+<div class="chatbox">
+
+<input id="prompt" placeholder="Ask any question...">
+
+<button onclick="askAI()">Send</button>
+
+</div>
+
+
+<div id="results" class="results"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
