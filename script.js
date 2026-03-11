@@ -38,7 +38,6 @@ document.getElementById("prompt").value
 const models=[
 
 "meta-llama/llama-3-8b-instruct",
-"meta-llama/llama-3.3-70b-instruct:free",
 
 "deepseek/deepseek-chat",
 
@@ -48,13 +47,9 @@ const models=[
 "google/gemma-3-27b-it:free",
 "google/gemma-3-4b-it:free",
 
-"openai/gpt-oss-20b:free",
 
 "arcee-ai/trinity-large-preview:free",
 
-"cognitivecomputations/dolphin-mistral-24b-venice-edition:free",
-
-"qwen/qwen3-next-80b-a3b-instruct:free",
 
 "nvidia/nemotron-nano-9b-v2:free",
 
@@ -182,5 +177,6 @@ if(!isOpen){
 content.style.display="block"
 
 }
+
 
 }
